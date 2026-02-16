@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\projectdata.xsd||{DEE6CEF9-3BCA-449A-82A6-FC757D6956FB}|",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:projectdata.xsd||{DEE6CEF9-3BCA-449A-82A6-FC757D6956FB}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\dto\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:dto\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\controllers\\projectmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:controllers\\projectmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\dto\\projectviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:dto\\projectviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\controllers\\teamcontrollerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:controllers\\teamcontrollerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\dto\\assignteamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:dto\\assignteamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|c:\\users\\anuro\\desktop\\anuroopa projects\\projectmanagementsystem\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEC481A-8499-195A-404B-E8713A87DF35}|ProjectManagementSystem.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/localhost/ProjectManagementDB/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Report1.rdlc [Design]",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Report1.rdlc",
+              "RelativeDocumentMoniker": "Report1.rdlc",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Report1.rdlc [Design]*",
+              "RelativeToolTip": "Report1.rdlc [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-02-14T09:26:05.353Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T08:52:09.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectData.xsd [Design]",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\ProjectData.xsd",
+              "RelativeDocumentMoniker": "ProjectData.xsd",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\ProjectData.xsd [Design]",
+              "RelativeToolTip": "ProjectData.xsd [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-02-14T08:46:42.946Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T10:04:29.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\DTO\\UpdateTaskDto.cs",
+              "RelativeDocumentMoniker": "DTO\\UpdateTaskDto.cs",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\DTO\\UpdateTaskDto.cs",
+              "RelativeToolTip": "DTO\\UpdateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:32:50.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-07T09:50:25.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Controllers\\ProjectManagerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectManagerController.cs",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Controllers\\ProjectManagerController.cs",
+              "RelativeToolTip": "Controllers\\ProjectManagerController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T20:03:57.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectViewDTO.cs",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\DTO\\ProjectViewDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\ProjectViewDTO.cs",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\DTO\\ProjectViewDTO.cs",
+              "RelativeToolTip": "DTO\\ProjectViewDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T20:31:17.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TeamControllerDTO.cs",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Controllers\\TeamControllerDTO.cs",
+              "RelativeDocumentMoniker": "Controllers\\TeamControllerDTO.cs",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Controllers\\TeamControllerDTO.cs",
+              "RelativeToolTip": "Controllers\\TeamControllerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:30:23.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssignTeamDTO.cs",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\DTO\\AssignTeamDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\AssignTeamDTO.cs",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\DTO\\AssignTeamDTO.cs",
+              "RelativeToolTip": "DTO\\AssignTeamDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T19:27:32.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "C:\\Users\\anuro\\Desktop\\Anuroopa Projects\\ProjectManagementSystem\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T18:43:07.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "dbo.Users.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/localhost/ProjectManagementDB/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/localhost/ProjectManagementDB/True/SqlTable/dbo.Users.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-07T10:29:54.807Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

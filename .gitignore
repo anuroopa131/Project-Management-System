@@ -1,0 +1,10 @@
+# Node.js
+node_modules/
+dist/
+.env
+
+# .NET
+bin/
+obj/
+appsettings.Development.json
+*.user

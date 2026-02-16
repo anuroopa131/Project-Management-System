@@ -1,0 +1,25 @@
+/* The container that holds everything */
+.app-layout {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden; /* Prevents double scrollbars */
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 260px; /* Fixed width */
+    height: 100vh;
+    background-color: #1a1a1a;
+    flex-shrink: 0; /* Prevents the sidebar from squishing */
+    color: white;
+}
+
+/* Main Content Area Styling */
+.main-body {
+    flex-grow: 1; /* Takes up all remaining horizontal space */
+    height: 100vh;
+    overflow-y: auto; /* Allows content to scroll vertically */
+    background-color: #f8f9fa;
+    padding: 1rem;
+}
